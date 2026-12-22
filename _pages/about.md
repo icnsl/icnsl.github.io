@@ -13,9 +13,6 @@ redirect_from:
   <div class="icnsl-showcase__intro-copy">
     <div class="icnsl-showcase__eyebrow">ICNSL</div>
     <h1 id="home-lab-title" class="icnsl-showcase__lead">Intelligent Communications and Networked Systems Laboratory</h1>
-    <div class="icnsl-showcase__tags" aria-label="Laboratory research themes">
-      <span>Wireless Communications</span><span>Intelligent Networks</span><span>Positioning &amp; Digital Twins</span>
-    </div>
   </div>
 </header>
 
@@ -40,7 +37,7 @@ redirect_from:
 </section>
 
 <section class="home-section home-section--news" aria-labelledby="home-news-heading">
-  <h2 id="home-news-heading">📢 Recent News</h2>
+  <h2 id="home-news-heading">📢 최근 소식</h2>
 
    <div class="home-section__list">
     <div class="home-section__entry">
@@ -82,7 +79,7 @@ redirect_from:
 </section>
 
 <section class="home-section home-section--research" aria-labelledby="home-research-heading">
-  <h2 id="home-research-heading">🔬 Research Areas</h2>
+  <h2 id="home-research-heading">🔬 연구 분야</h2>
 
 
   <div class="research-card-grid">
@@ -93,12 +90,11 @@ redirect_from:
         <span class="research-card__zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg>View larger</span>
       </a>
       <div class="research-card__body">
-        <div class="research-card__kicker">{{ area.kicker }}</div>
         <h3 class="research-card__title{% if area.title_style %} research-card__title--{{ area.title_style }}{% endif %}">{{ area.title }}</h3>
         <p class="research-card__description">{{ area.description }}</p>
         {% if area.publications and area.publications.size > 0 %}
         <div class="research-card__refs" aria-label="Representative publications">
-          <span>Representative work</span>
+          <span>대표 논문</span>
           {% for publication in area.publications %}
             <a href="{{ publication.url | relative_url }}">{{ publication.label }}</a>
           {% endfor %}

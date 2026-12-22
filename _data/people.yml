@@ -1,28 +1,28 @@
 # People page content. Add or edit members here rather than changing the page markup.
 faculty:
-  - name: "Jonghun Han"
+  - name: "한종훈 (Jonghun Han)"
     photo: "/images/profile.png"
     seal: "/images/sejong-university-seal.png"
-    role: "Assistant Professor"
-    department: "Department of Artificial Intelligence and Information Technology"
-    institution: "Sejong University"
+    role: "조교수"
+    department: "지능정보융합학과"
+    institution: "세종대학교"
     email: "jhan@sejong.ac.kr"
     scholar: "https://scholar.google.com/citations?user=ejo89aQAAAAJ"
     orcid: "https://orcid.org/0000-0003-2059-9404"
     researchgate: "https://www.researchgate.net/profile/Jonghun-Han"
     linkedin: "https://www.linkedin.com/in/jonghunhan001"
     bio:
-      - "I received my B.S., M.S., and Ph.D. degrees in Electrical Engineering and Computer Science from Seoul National University in 2010, 2012, and 2017."
-      - "I worked as a Staff Engineer at Samsung Electronics until October 2022, contributing to Wi-Fi SoC firmware development and IEEE 802.11 standardization."
-      - "Until February 2025, I was a Senior Researcher at the Korea Railroad Research Institute, focusing on private-5G railway technology, train positioning, and mission-critical railway applications."
-      - "Since March 2025, I have been an Assistant Professor in the Department of Artificial Intelligence and Information Technology at Sejong University, focusing on intelligent communication and networked systems."
+      - "서울대학교 전기컴퓨터공학부에서 2010년, 2012년, 2017년에 각각 학사, 석사, 박사 학위를 받았습니다."
+      - "2022년 10월까지 삼성전자에서 Staff Engineer로 근무하며 Wi-Fi SoC 펌웨어 개발과 IEEE 802.11 표준화에 참여했습니다."
+      - "2025년 2월까지 한국철도기술연구원 선임연구원으로 철도용 Private-5G 기술, 열차 측위, 미션 크리티컬 철도 응용을 연구했습니다."
+      - "2025년 3월부터 세종대학교 지능정보융합학과 조교수로 재직하며 지능형 통신 및 네트워크 시스템을 연구하고 있습니다."
 
 # Example member fields: name, photo, department/program, period, research, email, linkedin.
 graduate_researchers: []
 
 undergraduate_researchers:
-  - name: "Sehyun Choi (최세현)"
+  - name: "최세현 (Sehyun Choi)"
     photo:
-    department: "Department of Artificial Intelligence and Information Technology (지능정보융합학과)"
+    department: "지능정보융합학과"
     research: "TBD"
     email:

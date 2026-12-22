@@ -8,33 +8,29 @@ hide_title: true
 <header class="icnsl-showcase__intro">
   <div class="icnsl-showcase__glyph" aria-hidden="true"><i class="fas fa-briefcase"></i></div>
   <div class="icnsl-showcase__intro-copy">
-    <div class="icnsl-showcase__eyebrow">Career &amp; Service</div>
-    <div class="icnsl-showcase__tags" aria-label="Experience areas">
-      <span>Academia</span><span>Industry</span><span>Public Research</span>
-    </div>
   </div>
 </header>
 
 <section class="icnsl-section icnsl-section--experience" aria-labelledby="professional-experience-heading">
-  <h2 id="professional-experience-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">🏢</span><span>Professional Experience</span></h2>
+  <h2 id="professional-experience-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">🏢</span><span>경력</span></h2>
 
 <div class="timeline-list">
 
 <div class="timeline-entry">
   <div class="timeline-card">
     <div class="timeline-head">
-      <div class="timeline-title">Sejong University</div>
-      <div class="timeline-date">Mar. 2025–Present</div>
+      <div class="timeline-title">세종대학교</div>
+      <div class="timeline-date">2025.03–현재</div>
     </div>
 
     <div class="timeline-role">
-      Assistant Professor, Department of Artificial Intelligence and Information Technology, Seoul, Korea
+      조교수, 지능정보융합학과, 서울
     </div>
 
     <ul class="timeline-details">
-      <li>IEEE 802.11 Wi-Fi systems</li>
-      <li>Mobility and positioning</li>
-      <li>Digital Twin systems</li>
+      <li>IEEE 802.11 Wi-Fi 시스템</li>
+      <li>이동성 및 측위</li>
+      <li>디지털 트윈 시스템</li>
     </ul>
   </div>
 </div>
@@ -42,18 +38,18 @@ hide_title: true
 <div class="timeline-entry">
   <div class="timeline-card">
     <div class="timeline-head">
-      <div class="timeline-title">Korea Railroad Research Institute </div>
-      <div class="timeline-date">Oct. 2022–Feb. 2025</div>
+      <div class="timeline-title">한국철도기술연구원</div>
+      <div class="timeline-date">2022.10–2025.02</div>
     </div>
 
     <div class="timeline-role">
-      Senior Researcher, Train Control and Communication Lab., Uiwang, Korea
+      선임연구원, 열차제어통신연구실, 의왕
     </div>
 
     <ul class="timeline-details">
-      <li>Private-5G railway communication technology and cellular systems for railways</li>
-      <li>Train positioning systems and autonomous train control</li>
-      <li>Mission-critical railway communication applications</li>
+      <li>철도용 Private-5G 통신 기술 및 철도 셀룰러 시스템</li>
+      <li>열차 측위 시스템 및 열차 자율주행 제어</li>
+      <li>미션 크리티컬 철도 통신 응용</li>
     </ul>
   </div>
 </div>
@@ -61,17 +57,17 @@ hide_title: true
 <div class="timeline-entry">
   <div class="timeline-card">
     <div class="timeline-head">
-      <div class="timeline-title">Samsung Electronics</div>
-      <div class="timeline-date">Nov. 2017–Oct. 2022</div>
+      <div class="timeline-title">삼성전자</div>
+      <div class="timeline-date">2017.11–2022.10</div>
     </div>
 
     <div class="timeline-role">
-      Staff Engineer, Connectivity Development Team, Hwaseong, Korea
+      Staff Engineer, Connectivity 개발팀, 화성
     </div>
 
     <ul class="timeline-details">
-      <li>Wi-Fi system engineer</li>
-      <li>Wi-Fi SoC firmware development and verification</li>
+      <li>Wi-Fi 시스템 엔지니어</li>
+      <li>Wi-Fi SoC 펌웨어 개발 및 검증</li>
       <li>IEEE 802.11 MAC standard delegate, including participation in the IEEE 802.11be task group</li>
     </ul>
   </div>
@@ -80,12 +76,12 @@ hide_title: true
 <div class="timeline-entry">
   <div class="timeline-card">
     <div class="timeline-head">
-      <div class="timeline-title">Seoul National University </div>
-      <div class="timeline-date">Sep. 2017–Oct. 2017</div>
+      <div class="timeline-title">서울대학교</div>
+      <div class="timeline-date">2017.09–2017.10</div>
     </div>
 
     <div class="timeline-role">
-      Postdoctoral Research Scholar, Institute of New Media and Communications, Seoul, Korea
+      박사후연구원, 뉴미디어통신공동연구소, 서울
     </div>
   </div>
 </div>
@@ -96,7 +92,7 @@ hide_title: true
 </section>
 
 <section class="icnsl-section icnsl-section--experience" aria-labelledby="invited-talks-heading">
-  <h2 id="invited-talks-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">🎤</span><span>Invited Talks</span></h2>
+  <h2 id="invited-talks-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">🎤</span><span>초청 강연</span></h2>
 
 <div class="cv-list">
 
@@ -131,19 +127,19 @@ hide_title: true
 </section>
 
 <section class="icnsl-section icnsl-section--experience" aria-labelledby="advisory-service-heading">
-  <h2 id="advisory-service-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">🏛️</span><span>Advisory and Committee Service</span></h2>
+  <h2 id="advisory-service-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">🏛️</span><span>자문 및 위원회 활동</span></h2>
 
 <div class="service-list">
 
 <div class="service-entry">
   <div class="timeline-card">
     <div class="timeline-head">
-      <div class="timeline-title">KORAIL Business Development Committee</div>
-      <div class="timeline-date">Aug. 2024–Jul. 2026</div>
+      <div class="timeline-title">한국철도공사(KORAIL) 사업개발위원회</div>
+      <div class="timeline-date">2024.08–2026.07</div>
     </div>
 
     <div class="timeline-role">
-      External Member
+      외부위원
     </div>
   </div>
 </div>
@@ -151,12 +147,12 @@ hide_title: true
 <div class="service-entry">
   <div class="timeline-card">
     <div class="timeline-head">
-      <div class="timeline-title">Korea National Railway</div>
-      <div class="timeline-date">Jun. 2024–May. 2026</div>
+      <div class="timeline-title">국가철도공단</div>
+      <div class="timeline-date">2024.06–2026.05</div>
     </div>
 
     <div class="timeline-role">
-      Technical Advisory Committee Member
+      기술자문위원
     </div>
   </div>
 </div>
@@ -167,7 +163,7 @@ hide_title: true
 </section>
 
 <section class="icnsl-section icnsl-section--experience" aria-labelledby="academic-service-heading">
-  <h2 id="academic-service-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">📝</span><span>Academic Service</span></h2>
+  <h2 id="academic-service-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">📝</span><span>학술 활동</span></h2>
 
 <div class="service-list">
 

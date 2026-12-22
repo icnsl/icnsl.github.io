@@ -8,10 +8,6 @@ hide_title: true
 <header class="icnsl-showcase__intro">
   <div class="icnsl-showcase__glyph" aria-hidden="true"><i class="fas fa-book-open"></i></div>
   <div class="icnsl-showcase__intro-copy">
-    <div class="icnsl-showcase__eyebrow">Research Output</div>
-    <div class="icnsl-showcase__tags" aria-label="Publication categories">
-      <span>Journal Articles</span><span>Conference Papers</span>
-    </div>
   </div>
 </header>
 
@@ -163,7 +159,7 @@ pub-citation 안의 논문 정보만 수정하면 됩니다.
   <div class="pub-no">[C{{ conference_no }}]</div>
   <div class="pub-citation">
     Taeseop Lee, <strong>Jonghun Han</strong>, Myung-Sup Lee, Hyung-Sin Kim, and Saewoong Bahk,
-    “cABLE: Connection Interval Adaptation for BLE in Dynamic Wireless Environments,”<br>
+    “CABLE: Connection Interval Adaptation for BLE in Dynamic Wireless Environments,”<br>
     in <em>IEEE International Conference on Sensing, Communication, and Networking (SECON)</em> 2017,
     San Diego, USA, June 12–14, 2017.
     <div class="pub-doi">DOI: <a href="https://doi.org/10.1109/SAHCN.2017.7964929" target="_blank" rel="noopener noreferrer">10.1109/SAHCN.2017.7964929</a></div>

@@ -11,24 +11,20 @@ hide_title: true
 <header class="icnsl-showcase__intro">
   <div class="icnsl-showcase__glyph" aria-hidden="true"><i class="fas fa-users"></i></div>
   <div class="icnsl-showcase__intro-copy">
-    <div class="icnsl-showcase__eyebrow">Our Team</div>
-    <div class="icnsl-showcase__tags" aria-label="People categories">
-      <span>Faculty</span><span>Graduate Researchers</span><span>Undergraduate Researchers</span>
-    </div>
   </div>
 </header>
 
 <section class="people-section people-section--faculty icnsl-section">
   <h2 id="faculty" class="people-heading icnsl-section__heading">
     <span class="icnsl-section__icon" aria-hidden="true">🧑‍🏫</span>
-    <span>Faculty</span>
+    <span>교수</span>
   </h2>
 
   <div class="faculty-list">
   {% for member in people.faculty %}
     <article class="faculty-card">
       <div class="faculty-card__photo-wrap">
-        <img class="faculty-card__photo" src="{{ member.photo | relative_url }}" alt="Portrait of {{ member.name }}" loading="eager" decoding="async">
+        <img class="faculty-card__photo" src="{{ member.photo | relative_url }}" alt="{{ member.name }} 사진" loading="eager" decoding="async">
       </div>
 
       <header class="faculty-card__identity">
@@ -42,7 +38,7 @@ hide_title: true
 
       {% if member.seal %}
         <div class="faculty-card__seal">
-          <img src="{{ member.seal | relative_url }}" alt="Sejong University seal" loading="eager" decoding="async">
+          <img src="{{ member.seal | relative_url }}" alt="세종대학교 교표" loading="eager" decoding="async">
         </div>
       {% endif %}
 
@@ -55,7 +51,7 @@ hide_title: true
         </div>
       </details>
 
-      <nav class="faculty-card__links" aria-label="External links for {{ member.name }}">
+      <nav class="faculty-card__links" aria-label="{{ member.name }} 외부 링크">
         {% if member.email %}
           <a href="mailto:{{ member.email }}">
             <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
@@ -95,7 +91,7 @@ hide_title: true
 <section class="people-section icnsl-section">
   <h2 id="graduate-researchers" class="people-heading icnsl-section__heading">
     <span class="icnsl-section__icon" aria-hidden="true">🎓</span>
-    <span>Graduate Researchers</span>
+    <span>석사/박사 과정</span>
   </h2>
 
   {% if people.graduate_researchers.size > 0 %}
@@ -103,7 +99,7 @@ hide_title: true
   {% for member in people.graduate_researchers %}
     <article class="member-card">
       {% if member.photo %}
-        <img class="member-card__photo" src="{{ member.photo | relative_url }}" alt="Portrait of {{ member.name }}" loading="lazy" decoding="async">
+        <img class="member-card__photo" src="{{ member.photo | relative_url }}" alt="{{ member.name }} 사진" loading="lazy" decoding="async">
       {% else %}
         <div class="member-card__placeholder" aria-hidden="true">PHOTO</div>
       {% endif %}
@@ -116,7 +112,7 @@ hide_title: true
           <div class="member-card__program">{{ member.program }}</div>
         {% endif %}
         {% if member.period %}<div class="member-card__period">{{ member.period }}</div>{% endif %}
-        {% if member.research %}<p class="member-card__research"><strong>Research Area:</strong> {{ member.research }}</p>{% endif %}
+        {% if member.research %}<p class="member-card__research"><strong>연구 분야:</strong> {{ member.research }}</p>{% endif %}
         <div class="member-card__links">
           <span class="member-card__email">
             <strong>Email:</strong>
@@ -133,14 +129,14 @@ hide_title: true
   {% endfor %}
   </div>
   {% else %}
-  <div class="people-empty">Graduate researcher profiles will be added here.</div>
+  <div class="people-empty">아직 비어 있어요. 첫 번째 학생을 기다리는 중입니다 👀</div>
   {% endif %}
 </section>
 
 <section class="people-section icnsl-section">
   <h2 id="undergraduate-researchers" class="people-heading icnsl-section__heading">
     <span class="icnsl-section__icon" aria-hidden="true">📘</span>
-    <span>Undergraduate Researchers</span>
+    <span>학부연구생</span>
   </h2>
 
   {% if people.undergraduate_researchers.size > 0 %}
@@ -148,7 +144,7 @@ hide_title: true
   {% for member in people.undergraduate_researchers %}
     <article class="member-card">
       {% if member.photo %}
-        <img class="member-card__photo" src="{{ member.photo | relative_url }}" alt="Portrait of {{ member.name }}" loading="lazy" decoding="async">
+        <img class="member-card__photo" src="{{ member.photo | relative_url }}" alt="{{ member.name }} 사진" loading="lazy" decoding="async">
       {% else %}
         <div class="member-card__placeholder" aria-hidden="true">PHOTO</div>
       {% endif %}
@@ -161,7 +157,7 @@ hide_title: true
           <div class="member-card__program">{{ member.program }}</div>
         {% endif %}
         {% if member.period %}<div class="member-card__period">{{ member.period }}</div>{% endif %}
-        {% if member.research %}<p class="member-card__research"><strong>Research Area:</strong> {{ member.research }}</p>{% endif %}
+        {% if member.research %}<p class="member-card__research"><strong>연구 분야:</strong> {{ member.research }}</p>{% endif %}
         <div class="member-card__links">
           <span class="member-card__email">
             <strong>Email:</strong>
@@ -178,7 +174,7 @@ hide_title: true
   {% endfor %}
   </div>
   {% else %}
-  <div class="people-empty">Undergraduate researcher profiles will be added here.</div>
+  <div class="people-empty">아직 비어 있어요. 첫 번째 학생을 기다리는 중입니다 👀</div>
   {% endif %}
 </section>
 </div>

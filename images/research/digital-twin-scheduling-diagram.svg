@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1536" height="1024" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" role="img" aria-label="Physical twins send update tasks to an edge server that keeps a cyber twin of each one; users send inference tasks that run on those cyber twins. A scheduler orders both kinds of task to keep the twins fresh and fair.">
+  <defs>
+    <marker id="ab" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2 2l8 4-8 4" fill="none" stroke="#0071e3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="ao" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M2 2l8 4-8 4" fill="none" stroke="#bf4800" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <g id="arm" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-20 24h40M-4 24l-8-26 24-12M12-14l10 4M12-14l7-8"/><circle cx="-12" cy="-2" r="4.5" fill="currentColor"/>
+    </g>
+    <g id="car" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-26 12v-9q0-6 8-7l7-12h22l7 12q8 1 8 7v9z"/><path d="M-12-4h24"/><circle cx="-14" cy="14" r="5.5" fill="currentColor"/><circle cx="14" cy="14" r="5.5" fill="currentColor"/>
+    </g>
+    <g id="turbine" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 26V-2M0-2v-24M0-2l21 12M0-2l-21 12"/><circle cx="0" cy="-2" r="4.5" fill="currentColor"/>
+    </g>
+    <g id="user" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="-16" r="17"/><path d="M-32 34a32 28 0 0 1 64 0z"/>
+    </g>
+  </defs>
+
+  <!-- Physical twins -->
+  <text x="120" y="92" text-anchor="middle" font-size="28" font-weight="600" fill="#1d1d1f">Physical twins</text>
+  <g fill="#fff" stroke="#1d1d1f" stroke-width="4"><circle cx="120" cy="212" r="54"/><circle cx="120" cy="388" r="54"/><circle cx="120" cy="564" r="54"/></g>
+  <g color="#1d1d1f" stroke="#1d1d1f"><use xlink:href="#arm" href="#arm" x="120" y="210"/><use xlink:href="#car" href="#car" x="120" y="388"/><use xlink:href="#turbine" href="#turbine" x="120" y="564"/></g>
+  <g font-size="23" font-weight="600" fill="#6e6e73" text-anchor="middle"><text x="120" y="298">PT 1</text><text x="120" y="474">PT k</text><text x="120" y="650">PT K</text></g>
+
+  <!-- Update tasks: physical twin to cyber twin synchronisation -->
+  <text x="290" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#bf4800">Update tasks</text>
+  <g fill="none" stroke="#bf4800" stroke-width="4" stroke-linecap="round">
+    <path d="M186 212H386" marker-end="url(#ao)"/><path d="M186 388H386" marker-end="url(#ao)"/><path d="M186 564H386" marker-end="url(#ao)"/>
+  </g>
+  <text x="290" y="424" text-anchor="middle" font-size="21" fill="#6e6e73">PT–CT sync</text>
+
+  <!-- Edge server holding the cyber twins and the scheduler -->
+  <rect x="400" y="112" width="400" height="586" rx="34" fill="#fff" stroke="#1d1d1f" stroke-width="4"/>
+  <text x="600" y="158" text-anchor="middle" font-size="28" font-weight="600" fill="#1d1d1f">Edge server</text>
+  <g fill="#e8f2fd" stroke="#0071e3" stroke-width="3.5" stroke-dasharray="8 7">
+    <rect x="438" y="180" width="84" height="84" rx="22"/><rect x="558" y="180" width="84" height="84" rx="22"/><rect x="678" y="180" width="84" height="84" rx="22"/>
+  </g>
+  <g color="#0071e3" stroke="#0071e3"><use xlink:href="#arm" href="#arm" x="480" y="220"/><use xlink:href="#car" href="#car" x="600" y="221"/><use xlink:href="#turbine" href="#turbine" x="720" y="223"/></g>
+  <g font-size="23" font-weight="600" fill="#0071e3" text-anchor="middle"><text x="480" y="296">CT 1</text><text x="600" y="296">CT k</text><text x="720" y="296">CT K</text></g>
+  <text x="600" y="330" text-anchor="middle" font-size="21" fill="#6e6e73">Cyber twins</text>
+
+  <rect x="430" y="352" width="340" height="318" rx="24" fill="#f5f5f7"/>
+  <text x="600" y="392" text-anchor="middle" font-size="26" font-weight="600" fill="#1d1d1f">Scheduler</text>
+  <g stroke-width="3">
+    <rect x="456" y="410" width="288" height="46" rx="13" fill="#fbeee4" stroke="#bf4800"/>
+    <rect x="456" y="468" width="288" height="46" rx="13" fill="#e8f2fd" stroke="#0071e3"/>
+    <rect x="456" y="526" width="288" height="46" rx="13" fill="#e8f2fd" stroke="#0071e3"/>
+    <rect x="456" y="584" width="288" height="46" rx="13" fill="#fbeee4" stroke="#bf4800"/>
+  </g>
+  <g font-size="22" font-weight="600" text-anchor="middle">
+    <text x="600" y="441" fill="#bf4800">Update · CT 1</text><text x="600" y="499" fill="#0071e3">Inference · CT k</text><text x="600" y="557" fill="#0071e3">Inference · CT 1</text><text x="600" y="615" fill="#bf4800">Update · CT K</text>
+  </g>
+
+  <!-- Inference tasks: requests from users, responses back -->
+  <text x="914" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#0071e3">Inference tasks</text>
+  <g fill="none" stroke="#0071e3" stroke-width="4" stroke-linecap="round">
+    <path d="M1016 212H816" marker-start="url(#ab)" marker-end="url(#ab)"/><path d="M1016 388H816" marker-start="url(#ab)" marker-end="url(#ab)"/><path d="M1016 564H816" marker-start="url(#ab)" marker-end="url(#ab)"/>
+  </g>
+  <text x="914" y="424" text-anchor="middle" font-size="21" fill="#6e6e73">request · response</text>
+  <text x="1084" y="92" text-anchor="middle" font-size="28" font-weight="600" fill="#1d1d1f">Users</text>
+  <g fill="#fff" stroke="#1d1d1f"><use xlink:href="#user" href="#user" x="1084" y="206"/><use xlink:href="#user" href="#user" x="1084" y="382"/><use xlink:href="#user" href="#user" x="1084" y="558"/></g>
+
+  <text x="600" y="762" text-anchor="middle" font-size="27" font-weight="600" fill="#1d1d1f">Keeps every cyber twin fresh while inference meets its deadlines</text>
+</svg>

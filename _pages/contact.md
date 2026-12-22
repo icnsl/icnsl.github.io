@@ -8,10 +8,6 @@ hide_title: true
 <header class="icnsl-showcase__intro">
   <div class="icnsl-showcase__glyph" aria-hidden="true"><i class="fas fa-paper-plane"></i></div>
   <div class="icnsl-showcase__intro-copy">
-    <div class="icnsl-showcase__eyebrow">Get in Touch</div>
-    <div class="icnsl-showcase__tags" aria-label="Contact options">
-      <span>Email</span><span>Faculty Office</span><span>Student Lab</span>
-    </div>
   </div>
 </header>
 
@@ -30,19 +26,19 @@ hide_title: true
     <article class="contact-card contact-card--location">
       <div class="contact-card__icon" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
       <div class="contact-card__body">
-        <div class="contact-card__label">Location</div>
+        <div class="contact-card__label">위치</div>
         <div class="contact-location-list">
           <div class="contact-location-row">
-            <div class="contact-location-label">Faculty Office</div>
-            <div class="contact-location-text">Room 704, Daeyang AI Center</div>
+            <div class="contact-location-label">교수 연구실</div>
+            <div class="contact-location-text">대양AI센터 704호</div>
           </div>
           <div class="contact-location-row">
-            <div class="contact-location-label">Student Lab</div>
-            <div class="contact-location-text">Room 321, Daeyang AI Center</div>
+            <div class="contact-location-label">학생 연구실</div>
+            <div class="contact-location-text">대양AI센터 321호</div>
           </div>
           <div class="contact-location-row">
-            <div class="contact-location-label">Address</div>
-            <div class="contact-location-text contact-address">209, Neungdong-ro, Gwangjin-gu, Seoul 05006, South Korea (Sejong University)</div>
+            <div class="contact-location-label">주소</div>
+            <div class="contact-location-text contact-address">(05006) 서울특별시 광진구 능동로 209 세종대학교 대양AI센터</div>
           </div>
         </div>
       </div>
@@ -53,11 +49,11 @@ hide_title: true
 <section class="icnsl-section" aria-labelledby="map-heading">
   <h2 id="map-heading" class="icnsl-section__heading"><span class="icnsl-section__icon" aria-hidden="true">🗺️</span><span>Map</span></h2>
 
-  <article class="contact-map-card" aria-label="Sejong University map">
+  <article class="contact-map-card" aria-label="세종대학교 대양AI센터 지도">
     <div class="contact-map-card__header">
       <div class="contact-map-card__title">
         <span class="contact-map-card__icon" aria-hidden="true"><i class="fas fa-map"></i></span>
-        <span>Sejong University</span>
+        <span>세종대학교 대양AI센터</span>
       </div>
       <a class="contact-map-link" href="https://maps.app.goo.gl/btpSMxDUDCLdNDNW8" target="_blank" rel="noopener noreferrer">
         <span>Open in Google Maps</span><i class="fas fa-external-link-alt" aria-hidden="true"></i>

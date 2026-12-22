@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1536" height="1024" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Arial, sans-serif" role="img" aria-label="Low-power IoT packets share the channel with Wi-Fi traffic. Packets that are too short waste energy on overhead, packets that are too long are interrupted, and adapted packets fit the gaps.">
+  <!-- Interference bands running through every row -->
+  <g fill="#bf4800" opacity=".09">
+    <rect x="330" y="70" width="100" height="590"/><rect x="590" y="70" width="80" height="590"/><rect x="850" y="70" width="110" height="590"/><rect x="1080" y="70" width="50" height="590"/>
+  </g>
+
+  <!-- Wi-Fi traffic -->
+  <text x="60" y="124" font-size="29" font-weight="600" fill="#bf4800">Wi-Fi traffic</text>
+  <text x="60" y="156" font-size="23" fill="#6e6e73">higher power</text>
+  <g fill="#bf4800"><rect x="330" y="88" width="100" height="64" rx="12"/><rect x="590" y="88" width="80" height="64" rx="12"/><rect x="850" y="88" width="110" height="64" rx="12"/><rect x="1080" y="88" width="50" height="64" rx="12"/></g>
+  <path d="M270 190H1140" stroke="#d2d2d7" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Too short -->
+  <text x="60" y="274" font-size="29" font-weight="600" fill="#1d1d1f">Too short</text>
+  <text x="60" y="306" font-size="23" fill="#6e6e73">header overhead</text>
+  <g>
+    <g fill="#0071e3"><rect x="280" y="240" width="40" height="64" rx="9"/><rect x="440" y="240" width="40" height="64" rx="9"/><rect x="492" y="240" width="40" height="64" rx="9"/><rect x="544" y="240" width="40" height="64" rx="9"/><rect x="680" y="240" width="40" height="64" rx="9"/><rect x="732" y="240" width="40" height="64" rx="9"/><rect x="784" y="240" width="40" height="64" rx="9"/><rect x="970" y="240" width="40" height="64" rx="9"/><rect x="1022" y="240" width="40" height="64" rx="9"/></g>
+    <g fill="#1d1d1f"><rect x="280" y="240" width="16" height="64" rx="7"/><rect x="440" y="240" width="16" height="64" rx="7"/><rect x="492" y="240" width="16" height="64" rx="7"/><rect x="544" y="240" width="16" height="64" rx="7"/><rect x="680" y="240" width="16" height="64" rx="7"/><rect x="732" y="240" width="16" height="64" rx="7"/><rect x="784" y="240" width="16" height="64" rx="7"/><rect x="970" y="240" width="16" height="64" rx="7"/><rect x="1022" y="240" width="16" height="64" rx="7"/></g>
+  </g>
+
+  <!-- Too long -->
+  <text x="60" y="424" font-size="29" font-weight="600" fill="#1d1d1f">Too long</text>
+  <text x="60" y="456" font-size="23" fill="#6e6e73">interrupted</text>
+  <g>
+    <rect x="440" y="390" width="250" height="64" rx="12" fill="#0071e3" opacity=".3"/>
+    <rect x="440" y="390" width="16" height="64" rx="7" fill="#1d1d1f"/>
+    <rect x="590" y="390" width="80" height="64" fill="#bf4800"/>
+    <path d="M616 408l28 28M644 408l-28 28" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    <rect x="710" y="390" width="270" height="64" rx="12" fill="#0071e3" opacity=".3"/>
+    <rect x="710" y="390" width="16" height="64" rx="7" fill="#1d1d1f"/>
+    <rect x="850" y="390" width="110" height="64" fill="#bf4800"/>
+    <path d="M891 408l28 28M919 408l-28 28" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Adaptive -->
+  <text x="60" y="574" font-size="29" font-weight="600" fill="#0071e3">Adaptive</text>
+  <text x="60" y="606" font-size="23" fill="#6e6e73">fits the gaps</text>
+  <g>
+    <g fill="#0071e3"><rect x="440" y="540" width="140" height="64" rx="12"/><rect x="680" y="540" width="160" height="64" rx="12"/><rect x="970" y="540" width="100" height="64" rx="12"/></g>
+    <g fill="#1d1d1f"><rect x="440" y="540" width="16" height="64" rx="7"/><rect x="680" y="540" width="16" height="64" rx="7"/><rect x="970" y="540" width="16" height="64" rx="7"/></g>
+  </g>
+
+  <!-- Time axis and legend -->
+  <path d="M270 660H1132" stroke="#1d1d1f" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M1120 650l14 10-14 10" fill="none" stroke="#1d1d1f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1140" y="700" text-anchor="end" font-size="23" fill="#6e6e73">time</text>
+  <rect x="270" y="682" width="16" height="26" rx="6" fill="#1d1d1f"/>
+  <text x="296" y="703" font-size="23" fill="#6e6e73">header</text>
+  <rect x="400" y="682" width="40" height="26" rx="8" fill="#0071e3"/>
+  <text x="450" y="703" font-size="23" fill="#6e6e73">payload</text>
+
+  <text x="600" y="764" text-anchor="middle" font-size="27" font-weight="600" fill="#1d1d1f">More useful data per unit of energy</text>
+</svg>
