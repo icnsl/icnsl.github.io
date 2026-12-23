@@ -18,7 +18,7 @@ areas:
     title_style: "underline"
     image: "/images/research/ble-cooperative-scan-diagram.svg"
     image_full: "/images/research/ble-cooperative-scan-diagram.svg"
-    alt: "Two devices each scan a different subset of Wi-Fi channels and exchange their scan results over Bluetooth Low Energy, so both learn every access point with less repeated scanning."
+    alt: "Two devices scan different Wi-Fi channel sets and exchange their observations over Bluetooth Low Energy, reducing duplicate scans."
     description: "Cross-stack coordination between Wi-Fi and Bluetooth/BLE is used to reuse otherwise idle airtime and share scan information. These mechanisms improve throughput and reduce the time and energy cost of discovering nearby access points."
     publications:
       - label: "J1"
