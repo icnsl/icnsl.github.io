@@ -324,6 +324,39 @@ pub-citation 안의 특허 정보만 수정하면 됩니다.
 <div class="pub-entry" id="pub-pk{{ kr_patent_no }}">
   <div class="pub-no">[PK{{ kr_patent_no }}]</div>
   <div class="pub-citation">
+    <a class="patent-link" href="https://patents.google.com/patent/KR103040260B1/ko" target="_blank" rel="noopener noreferrer" title="특허 원문 보기 (새 탭에서 열림)">KR#10-3040260</a>,
+    “집성된 PPDU에 기초한 채널 사운딩을 위한 장치 및 방법,”
+    Eunsung Jeon, Wookbong Lee, Myeongjin Kim, Chulho Chung, and <strong>Jonghun Han</strong>,
+    2026.10.26.
+  </div>
+</div>
+
+{% assign kr_patent_no = kr_patent_no | plus: 1 %}
+<div class="pub-entry" id="pub-pk{{ kr_patent_no }}">
+  <div class="pub-no">[PK{{ kr_patent_no }}]</div>
+  <div class="pub-citation">
+    <a class="patent-link" href="https://patents.google.com/patent/KR103008377B1/ko" target="_blank" rel="noopener noreferrer" title="특허 원문 보기 (새 탭에서 열림)">KR#10-3008377</a>,
+    “시 민감 네트워크 패킷의 무선 송수신을 위한 무선 플로우 설정 방법 및 장치,”
+    Ilmu Byun, Youngju Kim, Sungsoo Park, <strong>Jonghun Han</strong>, and Yong-ki Yoon,
+    2026.08.19.
+  </div>
+</div>
+
+{% assign kr_patent_no = kr_patent_no | plus: 1 %}
+<div class="pub-entry" id="pub-pk{{ kr_patent_no }}">
+  <div class="pub-no">[PK{{ kr_patent_no }}]</div>
+  <div class="pub-citation">
+    <a class="patent-link" href="https://patents.google.com/patent/KR103008787B1/ko" target="_blank" rel="noopener noreferrer" title="특허 원문 보기 (새 탭에서 열림)">KR#10-3008787</a>,
+    “무선 통신에서 협력 공간 재사용을 위한 장치 및 방법,”
+    <strong>Jonghun Han</strong>, Chulho Chung, Sharan Naribole, and Srinivas Kandala,
+    2026.08.19.
+  </div>
+</div>
+
+{% assign kr_patent_no = kr_patent_no | plus: 1 %}
+<div class="pub-entry" id="pub-pk{{ kr_patent_no }}">
+  <div class="pub-no">[PK{{ kr_patent_no }}]</div>
+  <div class="pub-citation">
     <a class="patent-link" href="https://patents.google.com/patent/KR102992232B1/ko" target="_blank" rel="noopener noreferrer" title="특허 원문 보기 (새 탭에서 열림)">KR#10-2992232</a>,
     “WLAN 시스템에서 상향링크 빔포밍을 위한 장치 및 방법,”
     Eunsung Jeon, Chulho Chung, Myeongjin Kim, and <strong>Jonghun Han</strong>,
@@ -394,6 +427,17 @@ pub-citation 안의 특허 정보만 수정하면 됩니다.
     “공간 재사용을 이용하여 데이터를 전송하는 무선 통신 장치 및 이를 이용한 데이터 통신 방법,”
     <strong>Jonghun Han</strong>, Young-Wook Son, Sung-Hyun Choi, Seong-Won Kim, and Kang-Hyun Lee,
     2023.08.30.
+  </div>
+</div>
+
+{% assign kr_patent_no = kr_patent_no | plus: 1 %}
+<div class="pub-entry" id="pub-pk{{ kr_patent_no }}">
+  <div class="pub-no">[PK{{ kr_patent_no }}]</div>
+  <div class="pub-citation">
+    <a class="patent-link" href="https://patents.google.com/patent/KR101221531B1/ko" target="_blank" rel="noopener noreferrer" title="특허 원문 보기 (새 탭에서 열림)">KR#10-1221531</a>,
+    “클러스터 기반의 분산 해쉬 테이블 기법을 이용한 효율적인 컨텐츠 검색 방법 및 장치,”
+    Heesu Im, <strong>Jonghun Han</strong>, and Saewoong Bahk,
+    2013.01.07.
   </div>
 </div>
 
