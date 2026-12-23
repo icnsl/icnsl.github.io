@@ -60,5 +60,5 @@
   <text x="1084" y="92" text-anchor="middle" font-size="28" font-weight="600" fill="#1d1d1f">Users</text>
   <g fill="#fff" stroke="#1d1d1f"><use xlink:href="#user" href="#user" x="1084" y="206"/><use xlink:href="#user" href="#user" x="1084" y="382"/><use xlink:href="#user" href="#user" x="1084" y="558"/></g>
 
-  <text x="600" y="762" text-anchor="middle" font-size="27" font-weight="600" fill="#1d1d1f">Keeps every cyber twin fresh while inference meets its deadlines</text>
+  <text x="600" y="762" text-anchor="middle" font-size="27" font-weight="600" fill="#1d1d1f">Schedules updates and inference to improve freshness and reduce task rejections</text>
 </svg>
