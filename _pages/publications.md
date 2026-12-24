@@ -31,6 +31,18 @@ pub-citation 안의 논문 정보만 수정하면 됩니다.
 <div class="pub-entry" id="pub-j{{ journal_no }}">
   <div class="pub-no">[J{{ journal_no }}]</div>
   <div class="pub-citation">
+    Seonho Jang, Subin Choi, Jongseo Lee, <strong>Jonghun Han*</strong>, and Minchae Jung*,
+    “A Task-Centric Framework for Synchronization-Aware Digital Twin Systems,”<br>
+    <em>Mathematics</em>, vol. 14, No. 23: 4393, Nov. 2026.
+    <span class="pub-impact">(impact factor<span class="pub-metric-value">2.3</span>, SCIE top<span class="pub-metric-value pub-red">5.6%</span>)</span>
+    <div class="pub-doi">DOI: <a href="https://doi.org/10.3390/math14234393" target="_blank" rel="noopener noreferrer">10.3390/math14234393</a></div>
+  </div>
+</div>
+
+{% assign journal_no = journal_no | plus: 1 %}
+<div class="pub-entry" id="pub-j{{ journal_no }}">
+  <div class="pub-no">[J{{ journal_no }}]</div>
+  <div class="pub-citation">
     <strong>Jonghun Han</strong>, and Hongchan Kim*,
     “A Graph-Theoretic and Stochastic Analysis of BLE-Assisted Cooperative Wi-Fi Scanning,”<br>
     <em>Mathematics</em>, vol. 14, No. 17: 3214, Sep. 2026.
@@ -117,6 +129,30 @@ pub-citation 안의 논문 정보만 수정하면 됩니다.
 초기화 줄(assign conference_no = 0)은 이 목록에 한 번만 둡니다.
 {% endcomment %}
 {% assign conference_no = 0 %}
+
+{% assign conference_no = conference_no | plus: 1 %}
+<div class="pub-entry" id="pub-c{{ conference_no }}">
+  <div class="pub-no">[C{{ conference_no }}]</div>
+  <div class="pub-citation">
+    Haesoo Son, Jongseo Lee, <strong>Jonghun Han</strong>, and Minchae Jung,
+    “System-Level Performance Analysis of Frequency Reuse in Multibeam LEO Satellite Networks,”<br>
+    in <em>International Conference on Information and Communication Technology Convergence (ICTC)</em> 2026,
+    Jeju, Korea, Oct. 14–16, 2026, pp. 1518–1521.
+    <div class="pub-doi">DOI: <a href="https://doi.org/10.1109/ICTC71249.2026.11796646" target="_blank" rel="noopener noreferrer">10.1109/ICTC71249.2026.11796646</a></div>
+  </div>
+</div>
+
+{% assign conference_no = conference_no | plus: 1 %}
+<div class="pub-entry" id="pub-c{{ conference_no }}">
+  <div class="pub-no">[C{{ conference_no }}]</div>
+  <div class="pub-citation">
+    Hongchan Kim and <strong>Jonghun Han</strong>,
+    “Network for AI: Standardization Toward 6G,”<br>
+    in <em>International Conference on Information and Communication Technology Convergence (ICTC)</em> 2026,
+    Jeju, Korea, Oct. 14–16, 2026, pp. 1–2.
+    <div class="pub-doi">DOI: <a href="https://doi.org/10.1109/ICTC71249.2026.11797135" target="_blank" rel="noopener noreferrer">10.1109/ICTC71249.2026.11797135</a></div>
+  </div>
+</div>
 
 {% assign conference_no = conference_no | plus: 1 %}
 <div class="pub-entry" id="pub-c{{ conference_no }}">
